@@ -172,7 +172,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -184,7 +183,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -196,7 +194,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -520,8 +517,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -665,13 +662,17 @@
         "uuid": "9615ced4-c176-4209-8c47-df3a7a569adf"
       }
     ],
-    "used_designators": "#PWR7-9,#PWR11-14,#PWR93,#PWR95-99,#PWR101,#PWR103-106,C3-4,C6-17,D2-3,J4-5,L5,LS1-2,R1-16,SW1,TP1,U2",
+    "used_designators": "U3,C3-4,C14-15,R19-20,#PWR14-17,#PWR108",
     "variants": []
   },
   "sheets": [
     [
       "9615ced4-c176-4209-8c47-df3a7a569adf",
       "Root"
+    ],
+    [
+      "485d7ce0-94e8-48b8-8f10-206ad0976c9f",
+      "power"
     ]
   ],
   "text_variables": {},
